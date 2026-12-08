@@ -311,15 +311,9 @@ snake-species-classifier/
 
 ## Co-Authors
 
-- **Pratik Prajapati** — [GitHub](https://github.com/USERNAME_HERE)
-- **Vinita Soni** — [GitHub](https://github.com/USERNAME_HERE)
-- **Shraddha Singh** — [GitHub](https://github.com/USERNAME_HERE)
-- **Priya Singh** — [GitHub](https://github.com/USERNAME_HERE)
+- **Pratik Prajapati** — [GitHub](https://github.com/pratik-368)
+- **Vinita Soni** 
+- **Shraddha Singh** — [GitHub](https://github.com/shraddha-cse24)
+- **Priya Singh**
 
 *Built as an academic group course project on deep learning and computer vision.*
-
----
-
-## License
-
-This project is licensed under the [MIT License](LICENSE).
